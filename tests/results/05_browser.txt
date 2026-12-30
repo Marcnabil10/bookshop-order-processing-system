@@ -1,0 +1,23 @@
+PASS: Login screen renders
+PASS: Registration screen renders
+PASS: Customer signup and catalog navigation
+PASS: Customer publication year search
+PASS: Customer maximum price search
+PASS: Catalog search filters by author
+PASS: Cart item and total rendered
+PASS: Invalid card rejected in UI
+PASS: Successful simulated checkout
+PASS: Order visible in history
+PASS: Profile update through UI
+PASS: Catalog edit opens correct admin tab and book
+PASS: Administrator publication year search
+PASS: Administrator maximum price search
+PASS: Admin search and populated modify form
+PASS: Publisher management renders
+PASS: Negative stock rejected in UI
+PASS: Threshold generates pending order in UI
+PASS: Publisher confirmation increments stock in UI
+PASS: Sales-report defaults cover last 90 days through today
+PASS: All five report results render
+PASS: No browser JavaScript exceptions
+All 22 browser checks passed.

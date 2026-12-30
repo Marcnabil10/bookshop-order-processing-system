@@ -1,0 +1,14 @@
+PASS: 1. Admin login succeeds
+PASS: 2. Customer login succeeds
+PASS: 3. Customer blocked from Admin APIs (403)
+PASS: 4. Admin blocked from Customer cart API (403)
+PASS: 5. Search books by ISBN, title, author, publisher, category
+PASS: 6. Admin negative stock update rejected (API and DB guard)
+PASS: 7. Auto-replenish trigger fires when stock crosses below threshold
+PASS: 8. Confirm publisher order updates stock & blocks duplicate confirmation
+PASS: 9. Invalid Luhn credit card rejected at checkout
+PASS: 10. Simultaneous checkout prevents duplicate orders
+PASS: 11. All 5 Fall 2026 Reports return 200 with valid data
+PASS: 12. Logout clears shopping cart
+
+All 12 integration tests passed!

@@ -1,0 +1,9 @@
+PASS: CART_ITEM composite primary key matches mapping
+PASS: ORDER_ITEM composite primary key matches mapping
+PASS: BOOK_AUTHOR composite primary key matches mapping
+PASS: Composite cart key rejects duplicate pair
+PASS: Cart foreign key cascades parent ID update
+PASS: Cart foreign key cascades parent deletion
+PASS: Composite order key rejects duplicate pair
+PASS: History protection retained instead of cascade deletion
+All 8 mapping checks passed.

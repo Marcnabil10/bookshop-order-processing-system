@@ -1,0 +1,48 @@
+PASS: All nine seeded orders reconcile
+PASS: All sixteen triggers installed
+PASS: Reject new Confirmed publisher order
+PASS: Reject mismatched publisher
+PASS: Accept valid Pending publisher order
+PASS: Reject pending replenishment quantity edit
+PASS: Reject pending replenishment publisher edit
+PASS: Reject non-fixed replenishment quantity on insert
+PASS: Protect publisher-order history
+PASS: Reject direct edit of completed total
+PASS: Reject deletion of completed order items
+PASS: Reject deletion of completed order parent
+PASS: Reject adding items to completed sale
+PASS: Reject direct insertion of empty completed sale
+PASS: Reject empty primary author
+PASS: Reject NULL primary author
+PASS: Reject missing primary author
+PASS: Accept book with one primary author
+PASS: Reject removal of mandatory author
+PASS: Reject duplicate primary author as additional author
+PASS: Catalog displays both authors
+PASS: Reject duplicate author update
+PASS: Reject primary author collision
+PASS: Removing additional authors retains mandatory author
+PASS: Reject excessive cart insert
+PASS: Reject excessive cart update
+PASS: Reject invalid stored card suffix
+PASS: Reject invalid stored expiry
+PASS: New order starts at zero regardless of supplied total
+PASS: Reject falsified Pending order total
+PASS: Reject completing empty order
+PASS: Pending order total is not user-writable before finalization
+PASS: Finalize purchase: database computes exact total across two lines
+PASS: Reject sold-item update
+PASS: admin: exact publication year
+PASS: admin: maximum price inclusive
+PASS: admin: reject invalid year
+PASS: admin: reject invalid maximum price
+PASS: Three sold titles in Science
+PASS: Three sold titles in Art
+PASS: Three sold titles in Religion
+PASS: Three sold titles in History
+PASS: Three sold titles in Geography
+PASS: marc: exact publication year
+PASS: marc: maximum price inclusive
+PASS: marc: reject invalid year
+PASS: marc: reject invalid maximum price
+All 47 V6 integrity and search checks passed.

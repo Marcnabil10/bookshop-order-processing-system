@@ -1,0 +1,23 @@
+PASS: Login empty field feedback
+PASS: Registration invalid email
+PASS: Registration invalid phone
+PASS: Invalid year visibly rejected on add
+PASS: Error remains visible after timeout
+PASS: Negative price feedback
+PASS: Negative stock feedback
+PASS: Fractional threshold feedback
+PASS: Missing author feedback
+PASS: ISBN format feedback
+PASS: Corrected book saved once
+PASS: Edit validation visible while scrolled
+PASS: Admin invalid search feedback
+PASS: Publisher invalid phone feedback
+PASS: Reversed report dates feedback
+PASS: Report ISBN feedback
+PASS: Customer invalid search feedback
+PASS: Checkout invalid card feedback
+PASS: Checkout expired card feedback
+PASS: Profile invalid email feedback
+PASS: Password mismatch feedback
+PASS: No UI JavaScript errors
+All 22 browser validation checks passed.

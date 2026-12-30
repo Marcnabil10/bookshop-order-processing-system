@@ -1,0 +1,4 @@
+simulated_import_date	books_sold	sales	passed
+2026-12-30	20	1379.00	1
+simulated_import_date	books_sold	sales	passed
+2027-01-15	20	1379.00	1

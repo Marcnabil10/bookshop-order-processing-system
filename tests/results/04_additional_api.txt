@@ -1,0 +1,24 @@
+PASS: Administrator login
+PASS: Customer registration
+PASS: Profile editing
+PASS: Change password
+PASS: Logout
+PASS: Login with updated password
+PASS: Add book
+PASS: Single mandatory author is searchable
+PASS: Edit to multiple authors
+PASS: Catalog displays edited multiple authors
+PASS: Swap primary author atomically
+PASS: Primary swap preserves both author names
+PASS: Add quantity to cart
+PASS: Reduce stock below threshold
+PASS: Reject insufficient stock checkout
+PASS: Failed checkout preserves cart
+PASS: Failed checkout creates no order
+PASS: Replenishment created with quantity 20
+PASS: Publisher confirmation
+PASS: Confirmation really adds 20 copies
+PASS: Successful checkout
+PASS: Checkout deducts 8 copies
+PASS: Purchased order correctly stored
+All 23 additional API checks passed.

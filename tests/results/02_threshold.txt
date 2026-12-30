@@ -1,0 +1,10 @@
+test	passed
+Threshold-only edit creates no order	1
+test	passed
+Stock equal to threshold creates no order	1
+test	passed
+Stock below threshold creates one order	1
+test	passed
+Fixed replenishment is 20	1
+test	passed
+Further decrease below threshold creates no duplicate	1

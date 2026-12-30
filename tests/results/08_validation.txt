@@ -1,0 +1,154 @@
+PASS: Admin login
+PASS: Customer login
+PASS: Empty username
+PASS: Empty password
+PASS: Array username
+PASS: Oversized password
+PASS: Wrong credentials
+PASS: Add book rejects isbn "not-an-isbn"
+PASS: Add book rejects isbn "978123"
+PASS: Add book rejects isbn "1234567890123"
+PASS: Add book rejects title "   "
+PASS: Add book rejects title "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+PASS: Add book rejects publisher_id false
+PASS: Add book rejects publisher_id 1.5
+PASS: Add book rejects publisher_id 99999
+PASS: Add book rejects publication_year 24000
+PASS: Add book rejects publication_year 1449
+PASS: Add book rejects publication_year 2026.5
+PASS: Add book rejects publication_year "2e3"
+PASS: Add book rejects publication_year true
+PASS: Add book rejects price 0
+PASS: Add book rejects price -1
+PASS: Add book rejects price 25.001
+PASS: Add book rejects price "1e3"
+PASS: Add book rejects price 100000000
+PASS: Add book rejects price true
+PASS: Add book rejects price []
+PASS: Add book rejects category "Other"
+PASS: Add book rejects quantity_in_stock -1
+PASS: Add book rejects quantity_in_stock 1.5
+PASS: Add book rejects quantity_in_stock 2147483648
+PASS: Add book rejects quantity_in_stock true
+PASS: Add book rejects quantity_in_stock " "
+PASS: Add book rejects threshold -1
+PASS: Add book rejects threshold 2.5
+PASS: Add book rejects threshold 2147483648
+PASS: Add book rejects authors " , "
+PASS: Add book rejects authors "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+PASS: Add book rejects authors ["Name"]
+PASS: Add book rejects authors "Name, name"
+PASS: Invalid non-admin write still forbidden
+PASS: Valid book accepted after failures
+PASS: Duplicate ISBN rejected
+PASS: Edit book rejects title "   "
+PASS: Edit book rejects title "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+PASS: Edit book rejects publisher_id false
+PASS: Edit book rejects publisher_id 1.5
+PASS: Edit book rejects publisher_id 99999
+PASS: Edit book rejects publication_year 24000
+PASS: Edit book rejects publication_year 1449
+PASS: Edit book rejects publication_year 2026.5
+PASS: Edit book rejects publication_year "2e3"
+PASS: Edit book rejects publication_year true
+PASS: Edit book rejects price 0
+PASS: Edit book rejects price -1
+PASS: Edit book rejects price 25.001
+PASS: Edit book rejects price "1e3"
+PASS: Edit book rejects price 100000000
+PASS: Edit book rejects price true
+PASS: Edit book rejects price []
+PASS: Edit book rejects category "Other"
+PASS: Edit book rejects quantity_in_stock -1
+PASS: Edit book rejects quantity_in_stock 1.5
+PASS: Edit book rejects quantity_in_stock 2147483648
+PASS: Edit book rejects quantity_in_stock true
+PASS: Edit book rejects quantity_in_stock " "
+PASS: Edit book rejects threshold -1
+PASS: Edit book rejects threshold 2.5
+PASS: Edit book rejects threshold 2147483648
+PASS: Edit book rejects authors " , "
+PASS: Edit book rejects authors "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+PASS: Edit book rejects authors ["Name"]
+PASS: Edit book rejects authors "Name, name"
+PASS: Invalid updates leave book unchanged
+PASS: Valid boundary values accepted
+PASS: Signup rejects username "bad username"
+PASS: Signup rejects username "xxxxxxxxxxxxxxxxxxx
+PASS: Signup rejects password "short"
+PASS: Signup rejects password "xxxxxxxxxxxxxxxxxxx
+PASS: Signup rejects first_name ""
+PASS: Signup rejects last_name "xxxxxxxxxxxxxxxxxxx
+PASS: Signup rejects email "not-email"
+PASS: Signup rejects email "xxxxxxxxxxxxxxxxxxx
+PASS: Signup rejects phone "abc"
+PASS: Signup rejects phone "123"
+PASS: Signup rejects phone "1111111111111111"
+PASS: Signup rejects shipping_address "xxxxxxxxxxxxxxxxxxx
+PASS: Valid registration
+PASS: Duplicate account rejected
+PASS: Profile rejects first_name ""
+PASS: Profile rejects last_name "xxxxxxxxxxxxxxxxxxx
+PASS: Profile rejects email "not-email"
+PASS: Profile rejects email "xxxxxxxxxxxxxxxxxxx
+PASS: Profile rejects phone "abc"
+PASS: Profile rejects phone "123"
+PASS: Profile rejects phone "1111111111111111"
+PASS: Profile rejects shipping_address "xxxxxxxxxxxxxxxxxxx
+PASS: Profile duplicate email rejected
+PASS: Short new password
+PASS: Mismatched password confirmation
+PASS: Publisher rejects name ""
+PASS: Publisher rejects name "xxxxxxxxxxxxxxxxxxx
+PASS: Publisher rejects address "xxxxxxxxxxxxxxxxxxx
+PASS: Publisher rejects phone "abc"
+PASS: Publisher rejects phone "123"
+PASS: Valid publisher accepted
+PASS: Duplicate publisher rejected
+PASS: Reject malformed search field=wrong&query=a
+PASS: Reject malformed search field=year&query=24000
+PASS: Reject malformed search field=year&query=2e3
+PASS: Reject malformed search field=price&query=-1
+PASS: Reject malformed search field=price&query=0.001
+PASS: Reject malformed search field=price&query=NaN
+PASS: Reject malformed search category=Other
+PASS: Reject malformed search query=a&query=b
+PASS: Reject malformed search query=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+PASS: Zero maximum price valid search
+PASS: Reject cart quantity 0
+PASS: Reject cart quantity -1
+PASS: Reject cart quantity 1.5
+PASS: Reject cart quantity true
+PASS: Reject cart quantity []
+PASS: Reject cart quantity 2147483648
+PASS: Reject cart quantity " "
+PASS: Reject cart quantity 9999
+PASS: Reject malformed cart ISBN
+PASS: Reject missing cart book
+PASS: Valid cart item
+PASS: Reject payment {"cardNumber":"1111111111111111","expiryDate":"08/29"}
+PASS: Reject payment {"cardNumber":"bad","expiryDate":"08/29"}
+PASS: Reject payment {"cardNumber":"4532015112830366","expiryDate":"13/29"}
+PASS: Reject payment {"cardNumber":"4532015112830366","expiryDate":"01/20"}
+PASS: Reject payment {"cardNumber":"4532015112830366","expiryDate":1234}
+PASS: Invalid payments preserve cart
+PASS: Reject malformed cart removal
+PASS: Valid cart removal
+PASS: Reject checkout with empty cart
+PASS: Reject report date startDate=2026-02-30&endDate=2026-12-30
+PASS: Reject report date startDate=2026-12-30&endDate=2026-01-01
+PASS: Reject report date startDate=&endDate=2026-12-30
+PASS: Reject report date startDate=0000-01-01&endDate=2026-12-30
+PASS: Reject invalid report category
+PASS: Reject invalid report ISBN
+PASS: Reject malformed publisher order ID
+PASS: Reject out-of-range publisher order ID
+PASS: Malformed JSON returns readable error
+PASS: SQL rejects malformed ISBN
+PASS: SQL rejects malformed email
+PASS: SQL rejects malformed customer phone
+PASS: SQL rejects malformed username
+PASS: SQL rejects malformed publisher phone
+PASS: SQL still rejects negative stock
+PASS: SQL rejects invalid year
+All 153 validation checks passed.
